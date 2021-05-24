@@ -1,0 +1,1 @@
+Explanations on Game.instance, InGame.instance, GameModel, the GameModel being cloned, Model vs Simulation, Models and their Behaviors, etc.
