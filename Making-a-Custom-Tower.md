@@ -2,12 +2,12 @@ Guide on using the new ModTower system to make a custom tower
 
 Using custom models might be its own page 
 
-This page will serve as a tutorial for creating a custom Tower. Having at least a partial understanding of the (ModContent)[https://github.com/gurrenm3/BTD-Mod-Helper/wiki/ModContent] system is recommended if you want a better understanding of what exactly these steps do.
+This page will serve as a tutorial for creating a custom Tower. Having at least a partial understanding of the [ModContent](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/ModContent) system is recommended if you want a better understanding of what exactly these steps do.
 
 
 # ModTower
 
-The first and most important part of making a custom Tower is to create a new class in your project that extends from `ModTower`. As soon as you add in ` : ModTower` to your class, your IDE should prompt you to override a number of required Properties and one required method. The explanations for those are as follows:
+The first and most important part of making a custom Tower is to create a new class in your project that extends from `ModTower`. As soon as you add in ` : ModTower` to your class, your IDE should prompt you to override a number of required Properties and one required Method. The explanations for those are as follows:
 
 ## Required Properties
 
@@ -32,7 +32,6 @@ The first and most important part of making a custom Tower is to create a new cl
 The `towerModel` variable represents a `TowerModel` object that has already been prepared by the Mod Helper for you to edit. Basically all of the simple things like `name`, `id`, `tiers`, `appliedUpgrades`, `display` have already been taken care of at this point, so the main thing you need to do here is change the Tower's `behaviors`.
 
 All this method actually needs to do is set up the 0-0-0 version of your Tower, because the `ModUpgrade` system will be doing the rest.
-
 
 # ModUpgrade(s)
 
@@ -59,4 +58,52 @@ Similarly to `ModTower`, there's just one required method to override, and it's 
 Also similarly to `TowerModel`, the basic information of the tower is already there, so if you want this upgrade to have different effects depending on what tier the tower is, you can access `towerModel.tiers` or even `towerModel.appliedUpgrades` (just remember to use `ModContent.UpgradeID<T>()` to use the exact name).
 
 By default, `ModUpgrade`s will be applied by doing all the top path ones first, then the middle path, then the bottom path, going in tier order 1 - 5 within the paths. If you want to change that, look at the optional `Priority` property.
+
+# Tower Visuals
+
+Just using the above steps, you can create a fully functioning Custom Tower. It's just gonna look exactly like the `BaseTower` we copied from :/
+
+If you want to give your Tower a custom look, you have two different options, with a third in the works by us.
+
+First, you can use the 2D Display Model system to just have your Tower rendered as an unanimated png. This is good if you don't want to dip your toes into the world of 3D Display Models even a little bit.
+
+Second, you can create `ModTowerDisplay` classes that are copies of existing BTD 3D models and change their colors and properties.
+
+
+## 2D Towers
+
+The first thing you need to do is to add `public override bool Use2DModel => true;` to your `ModTower` class.
+
+Then, you'll decide if you want to override the `Get2DTexture(int[] tiers)` method in your `ModTower` class.
+
+`Get2DTexture` takes in an `int[3]` and returns the file name of a the correct texture to display for the tower (no directory path or .png).
+
+By default, if you had a `ModTower` CardMonkey with tiers 2-3-0, it would try (in order): CardMonkey-230, CardMonkey-X3X, CardMonkey-2XX, CardMonkey.
+
+If you want to provide different functionality for getting the png file name for your tower, then override this method and do so, otherwise just include as many .pngs as you want with appropriate names and the `ModTower` will use them.
+
+**IMPORTANT: If you don't know how to include texture's in your mod's .dll, then read [here]()**
+
+## ModTowerDisplays
+
+
+
+Further Information:
+
+
+## Optional Properties
+
+These are properties that already have default values for your `ModTower`, so only change these if you actually have to.
+
+`Name`: Change the Tower's internal name from just being the name of your class
+
+`DisplayName`: Change the Tower's displayed name from just being `Name` but with spaces added
+
+`Portrait`: Change the default .png name for the Tower portrait from just being `Name`-Portrait
+
+`Icon`: Change the default .png name for the Tower icon from just being `Name`-Icon
+
+`Use2DModel`: Make your tower use the 2D Display system
+
+`PixelsPerUnit` 
 
