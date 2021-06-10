@@ -1,7 +1,3 @@
-Guide on using the new ModTower system to make a custom tower
-
-Using custom models might be its own page 
-
 This page will serve as a tutorial for creating a custom Tower. Having at least a partial understanding of the [ModContent](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/ModContent) system is recommended if you want a better understanding of what exactly these steps do.
 
 
@@ -33,6 +29,14 @@ The `towerModel` variable represents a `TowerModel` object that has already been
 
 All this method actually needs to do is set up the 0-0-0 version of your Tower, because the `ModUpgrade` system will be doing the rest.
 
+## Portrait and Icon
+
+The Icon and Portrait for your Tower are defaulted to being .png files named `TowerClass`-Portrait and `TowerClass`-Icon where `TowerClass` is the name of your class that extends `ModTower`.
+
+If you want to change this, then you can override the `Portrait` / `Icon` properties in your `TowerClass`.
+
+***
+
 # ModUpgrade(s)
 
 This is one of the main reasons you'd want to use the Mod Helper for your custom Tower rather than doing it all yourself. Instead of having to define the behavior of every different crosspath of your Tower yourself, the Mod Helper can let you define your individual upgrades and write the exact changes that they apply to the `TowerModel`.
@@ -59,6 +63,8 @@ Also similarly to `TowerModel`, the basic information of the tower is already th
 
 By default, `ModUpgrade`s will be applied by doing all the top path ones first, then the middle path, then the bottom path, going in tier order 1 - 5 within the paths. If you want to change that, look at the optional `Priority` property.
 
+***
+
 # Tower Visuals
 
 Just using the above steps, you can create a fully functioning Custom Tower. It's just gonna look exactly like the `BaseTower` we copied from :/
@@ -82,16 +88,25 @@ By default, if you had a `ModTower` CardMonkey with tiers 2-3-0, it would try (i
 
 If you want to provide different functionality for getting the png file name for your tower, then override this method and do so, otherwise just include as many .pngs as you want with appropriate names and the `ModTower` will use them.
 
-**IMPORTANT: If you don't know how to include texture's in your mod's .dll, then read [here]()**
-
 ## ModTowerDisplays
 
+Before you even start this, make sure you've read through [how to use normal ModDisplays](). Once you understand that, then this should be very straightforward.
+
+Instead of extending `ModDisplay` with your class, extend `ModTowerDisplay<TowerClass>` where `TowerClass` is your class that extends `ModTower`.
+
+When you do this, instead of if requiring you to override `ModifyDisplayNode(UnityDisplayNode node)`, it'll require you to override `UseForTower(int[] tiers)`.
+
+`UseForTower` simply takes in an `int[3]` of the Tower's tiers and just returns `true` or `false` for if your Tower should use this Model at those given tiers.
+
+`ModifyDisplayNode` is not required to be overridden, but that's just because it now has the default behavior of setting the Mesh Texture of the Node to be a .png file with the same name as the class. If you want to do something more than that, you'll still want to override this method.
 
 
-Further Information:
+***
+
+# Congratulations! You know have all the required information to make a fully featured Custom Tower. The rest of this page will just have more information about optional things you can do with your Towers and Upgrades
 
 
-## Optional Properties
+## Optional TowerModel Properties
 
 These are properties that already have default values for your `ModTower`, so only change these if you actually have to.
 
@@ -103,7 +118,4 @@ These are properties that already have default values for your `ModTower`, so on
 
 `Icon`: Change the default .png name for the Tower icon from just being `Name`-Icon
 
-`Use2DModel`: Make your tower use the 2D Display system
-
 `PixelsPerUnit` 
-
