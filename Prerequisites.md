@@ -3,3 +3,22 @@ Will talk about:
 * needing an IDE (only Visual Studio Community info? or also include VSCode? prob no Rider info needed)
 * making sure they have the .xml file to get Mod Helper documentation
 * any .NET minimum versions that might be reqiured
+
+## Owning BTD6
+
+We are only providing support for modifying legitimately purchased copies of the game. Seriously, it's $10 and goes on sale all the time. Just buy it.
+
+
+## Having an IDE (Integrated Development Environment)
+
+The kind of modding that we're supporting with the helper is a bit too advanced to just use a standard text editor like Notepad. You're going to want to use an actual C# IDE, with our recommendation being **[Visual Studio Community](https://visualstudio.microsoft.com/vs/community/)**. 
+
+Other viable options exist like JetBrains [Rider](https://www.jetbrains.com/rider/) (free 30 day trial, more familiar for IntelliJ users) or [VSCode](https://code.visualstudio.com/download) (free, more generalized, would need to download the right extensions for all required features.) In this guide however, we'll only be covering Visual Studio.
+
+## Mod Helper Documentation
+
+Users of the Mod Helper may have noticed that our [releases](https://github.com/gurrenm3/BTD-Mod-Helper/releases) come in zip files with both a .dll file and .xml file. The .dll is obviously the mod itself, but the .xml file represents all the internal documentation that we've added to the Mod Helper.
+
+To be able to see all this documentation from within your IDE, all you have to do is make sure you have the .xml file in the same folder as the .dll file that you added to your project as a dependency.
+
+Then, you should be able to see helpful comments like on Mod Helper methods like this. [screenshot]
