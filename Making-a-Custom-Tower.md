@@ -32,3 +32,31 @@ The first and most important part of making a custom Tower is to create a new cl
 The `towerModel` variable represents a `TowerModel` object that has already been prepared by the Mod Helper for you to edit. Basically all of the simple things like `name`, `id`, `tiers`, `appliedUpgrades`, `display` have already been taken care of at this point, so the main thing you need to do here is change the Tower's `behaviors`.
 
 All this method actually needs to do is set up the 0-0-0 version of your Tower, because the `ModUpgrade` system will be doing the rest.
+
+
+# ModUpgrade(s)
+
+This is one of the main reasons you'd want to use the Mod Helper for your custom Tower rather than doing it all yourself. Instead of having to define the behavior of every different crosspath of your Tower yourself, the Mod Helper can let you define your individual upgrades and write the exact changes that they apply to the `TowerModel`.
+
+For every Upgrade you want your Tower to have, create a class for it that extends `ModUpgrade<TowerClass>`, where `TowerClass` is your `ModTower` extending class that this upgrade is for. When you do, you'll have to override the following:
+
+## Required Properties
+
+`Path`: Which path this is an upgrade for. Use the provided `TOP`, `MIDDLE, and `BOTTOM` constants. (But they are just 0, 1, and 2)
+
+`Tier`: What tier the upgrade is, 1 - 5.
+
+`Cost`: The cost that your Upgrade should be on Medium difficulty.
+
+`Description`: The text description to use for this Upgrade, as seen in the Selection Menu and Upgrade Menu.
+
+## ApplyUpgrade
+
+Similarly to `ModTower`, there's just one required method to override, and it's the most important.
+
+`ApplyUpgrade(TowerModel towerModel)` should contain the code to change a `TowerModel` from one that doesn't have the effects of this upgrade to one that does.
+
+Also similarly to `TowerModel`, the basic information of the tower is already there, so if you want this upgrade to have different effects depending on what tier the tower is, you can access `towerModel.tiers` or even `towerModel.appliedUpgrades` (just remember to use `ModContent.UpgradeID<T>()` to use the exact name).
+
+By default, `ModUpgrade`s will be applied by doing all the top path ones first, then the middle path, then the bottom path, going in tier order 1 - 5 within the paths. If you want to change that, look at the optional `Priority` property.
+
