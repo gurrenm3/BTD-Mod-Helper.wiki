@@ -21,7 +21,7 @@ BTD Mod Helper Wiki
 
 [ModContent](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/ModContent)
 
-[Custom Textures and Displays]()
+[Custom Textures and Displays](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Custom-Textures-and-Displays)
 
 [Making a Custom Tower](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Making-a-Custom-Tower)
 
