@@ -19,6 +19,10 @@ BTD Mod Helper Wiki
 
 [Using Mod Helper Hooks](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Using-Mod-Helper-Hooks)
 
+[ModContent](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/ModContent)
+
+[Custom Textures and Displays]()
+
 [Making a Custom Tower](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Making-a-Custom-Tower)
 
 [In Game Mod Settings](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/In-Game-Mod-Settings)
