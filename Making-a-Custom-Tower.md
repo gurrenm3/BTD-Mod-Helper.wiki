@@ -33,7 +33,7 @@ All this method actually needs to do is set up the 0-0-0 version of your Tower, 
 
 The Icon and Portrait for your Tower are defaulted to being .png files named `TowerClass`-Portrait and `TowerClass`-Icon where `TowerClass` is the name of your class that extends `ModTower`.
 
-If you want to change this, then you can override the `Portrait` / `Icon` properties in your `TowerClass`.
+If you want to change this, then you can override the `Portrait` / `Icon` properties.
 
 ***
 
@@ -62,6 +62,14 @@ Similarly to `ModTower`, there's just one required method to override, and it's 
 Also similarly to `TowerModel`, the basic information of the tower is already there, so if you want this upgrade to have different effects depending on what tier the tower is, you can access `towerModel.tiers` or even `towerModel.appliedUpgrades` (just remember to use `ModContent.UpgradeID<T>()` to use the exact name).
 
 By default, `ModUpgrade`s will be applied by doing all the top path ones first, then the middle path, then the bottom path, going in tier order 1 - 5 within the paths. If you want to change that, look at the optional `Priority` property.
+
+## Portrait and Icon
+
+The Icon associated with your Upgrade and the Portrait for your Tower when this is its strongest upgrade are defaulted to being .png files named `UpradeClass`-Portrait and `UpradeClass`-Icon where `UpradeClass` is the name of your class that extends `ModUpgrade`.
+
+If you want to change this, then you can override the `Portrait` / `Icon` properties.
+
+The Mod Helper uses the same logic as the base game does for deciding that towers with two highest tier upgrades at the same tier should have portraits determined as Middle > Top > Bottom.
 
 ***
 
@@ -103,19 +111,4 @@ When you do this, instead of if requiring you to override `ModifyDisplayNode(Uni
 
 ***
 
-# Congratulations! You know have all the required information to make a fully featured Custom Tower. The rest of this page will just have more information about optional things you can do with your Towers and Upgrades
-
-
-## Optional TowerModel Properties
-
-These are properties that already have default values for your `ModTower`, so only change these if you actually have to.
-
-`Name`: Change the Tower's internal name from just being the name of your class
-
-`DisplayName`: Change the Tower's displayed name from just being `Name` but with spaces added
-
-`Portrait`: Change the default .png name for the Tower portrait from just being `Name`-Portrait
-
-`Icon`: Change the default .png name for the Tower icon from just being `Name`-Icon
-
-`PixelsPerUnit` 
+# Congratulations! You know have all the required information to make a fully featured Custom Tower.
