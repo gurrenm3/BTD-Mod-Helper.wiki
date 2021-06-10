@@ -13,6 +13,10 @@ Other viable options exist like JetBrains [Rider](https://www.jetbrains.com/ride
 
 TODO: do we need a guide for this?
 
+## Basic Understanding of C#
+
+This wiki is not a C# tutorial. There are many places online you can go to in order to learn more. BTD mods will almost always be open source, so you can also try to learn more by looking at them.
+
 ## Mod Helper Documentation
 
 Users of the Mod Helper may have noticed that our [releases](https://github.com/gurrenm3/BTD-Mod-Helper/releases) come in zip files with both a .dll file and .xml file. The .dll is obviously the mod itself, but the .xml file represents all the internal documentation that we've added to the Mod Helper.
