@@ -23,6 +23,6 @@ BTD Mod Helper Wiki
 
 [In Game Mod Settings](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/In-Game-Mod-Settings)
 
-[Auto Updating]
+[Auto Updating](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Auto-Updating)
 
 [Most Common Extension Methods]
