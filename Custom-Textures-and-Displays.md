@@ -26,6 +26,8 @@ If you're working somewhere outside of a class extending `ModContent`, then you'
 
 # ModDisplay
 
+The `ModDisplay` class provides for an easy way to use modified versions of existing 3d Display Models, or fully custom 2D Display Models.
+
 
 
 
