@@ -1,0 +1,1 @@
+The Mod Helper contains a simple way to let your mod update automatically.
