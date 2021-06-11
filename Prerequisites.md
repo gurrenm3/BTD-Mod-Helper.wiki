@@ -9,9 +9,9 @@ The kind of modding that we're supporting with the helper is a bit too advanced 
 
 Other viable options exist like JetBrains [Rider](https://www.jetbrains.com/rider/) (free 30 day trial, more familiar for IntelliJ users) or [VSCode](https://code.visualstudio.com/download) (free, more generalized, would need to download the right extensions for all required features.) In this guide however, we'll only be covering Visual Studio.
 
-## Installing Visual Studio
+## Visual Studio
 
-TODO: do we need a guide for this?
+TODO: guide for installing and setting up visual studio
 
 ## Basic Understanding of C#
 
