@@ -32,13 +32,13 @@ When you create your own class that extends `ModDisplay`, it will prompt you to 
 
 ## Required Properties
 
-`BaseDisplay`: Similar to the `BaseTower` property of `ModTower`, this is the Display that will be copied for your display. This is a GUID, so you can either just copy that in directly if you know it, or do something like `public override string BaseDisplay => Game.instance.model.GetTower(TowerType.DartMonkey).display;`
+`BaseDisplay`: Similar to the `BaseTower` property of `ModTower`, this is the Display that will be copied for your display. This is a GUID, so you can either just copy that in directly if you know it, or do something like `public override string BaseDisplay => Game.instance.model.GetTower(TowerType.DartMonkey).display;` There's also constants like `Generic2dDisplay` that you could use.
 
 `ModifyDisplayNode(UnityDisplayNode node)`: Code to modify your base display node however you like.
 
 The most two most common things you'd do for a simple modified node would be:
 
-```Set2DTexture(node, Name);``` to set a 2D Display Models texture to be the a .png with the same name as your `ModDisplay` class
+```Set2DTexture(node, Name);``` to set a 2D Display Models texture to be the a .png with the same name as your `ModDisplay` class.
 
 or
 
@@ -48,6 +48,8 @@ To get the .png files to edit for custom mesh textures, you can either use somet
 
 ## Applying ModDisplays
 
+The easiest way to use your display is through our `ApplyDisplay<T>()` extension methods present on things that you'd be using them for like `TowerModel`s, `ProjectileModel`s or just `DisplayModel`s.
+
+Note that for Towers, there's a special `ModTowerDisplay` class you ought to use that you can read about [here](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Common-Extension-Methods).
 
 
-For information on using `ModTowerDisplay`s, visit
