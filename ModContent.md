@@ -17,6 +17,8 @@ Also note that since all the classes like `ModTower` are subclasses of `ModConte
 
 ## Loading Multiple Versions of a Single ModContent
 
+Note: this is an advanced feature that many people may never need to use.
+
 Sometimes you might want to make many different versions of a very similar bit of `ModContent`. Instead of having to manually make a bunch of files, you can override the `Load()` method in your ModContent. This is probably best illustrated with an example:
 
 ```cs
