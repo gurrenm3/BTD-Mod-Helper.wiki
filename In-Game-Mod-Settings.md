@@ -32,6 +32,7 @@ A `ModSettingString` holds a string, obviously. You can use `validation` to make
 public class Main : BloonsTD6Mod
 {
     private static readonly ModSettingInt Cost = 500;  // implict operator in action
+
     private static readonly ModSettingDouble Range = new ModSettingDouble(50.0)
     {
         displayName = "Tower Range",
@@ -39,13 +40,16 @@ public class Main : BloonsTD6Mod
         maxValue = 100.0,
         isSlider = true
     };
+
     private static readonly ModSettingBool SuperSecretSetting = false;
+
     private static readonly ModSettingString Message = new ModSettingString("hey")
     {
         validation = ModSettingString.Alphanumeric
     };
-    /* ... */
 
+    /* Can just use these values like normal in the code */
+}
 ```
 
 
