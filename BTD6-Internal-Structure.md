@@ -1,5 +1,4 @@
-Explanations on Game.instance, InGame.instance, GameModel, the GameModel being cloned, Model vs Simulation, Models and their Behaviors, etc.
-
+Some useful information about the internal structure of BTD6 so that you don't have to find it out yourself.
 
 ## Game.instance
 
