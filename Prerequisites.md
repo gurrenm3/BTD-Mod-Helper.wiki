@@ -1,3 +1,5 @@
+This page covers what you need to have before you get started with BTD modding.
+
 ## Owning BTD6
 
 We are only providing support for modifying legitimately purchased copies of the game. Seriously, it's $10 and goes on sale all the time. Just buy it.
