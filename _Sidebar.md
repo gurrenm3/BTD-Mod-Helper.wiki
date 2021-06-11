@@ -29,4 +29,4 @@ BTD Mod Helper Wiki
 
 [Auto Updating](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Auto-Updating)
 
-[Most Common Extension Methods](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Most-Common-Extension-Methods)
+[Common Extension Methods](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Most-Common-Extension-Methods)
