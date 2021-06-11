@@ -1,4 +1,4 @@
-This page will serve as a tutorial for creating a custom Tower. Having at least a partial understanding of the [ModContent](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/ModContent) system is recommended if you want a better understanding of what exactly these steps do.
+This page will serve as an overview for creating a custom Tower. Having at least a partial understanding of the [ModContent](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/ModContent) system is recommended if you want a better understanding of what exactly these steps do.
 
 
 # ModTower
