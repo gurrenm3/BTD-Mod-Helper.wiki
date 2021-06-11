@@ -28,6 +28,25 @@ If you're working somewhere outside of a class extending `ModContent`, then you'
 
 The `ModDisplay` class provides for an easy way to use modified versions of existing 3d Display Models, or fully custom 2D Display Models.
 
+When you create your own class that extends `ModDisplay`, it will prompt you to override one Property and 1 Method.
+
+## Required Properties
+
+`BaseDisplay`: Similar to the `BaseTower` property of `ModTower`, this is the Display that will be copied for your display. This is a GUID, so you can either just copy that in directly if you know it, or do something like `public override string BaseDisplay => Game.instance.model.GetTower(TowerType.DartMonkey).display;`
+
+`ModifyDisplayNode(UnityDisplayNode node)`: Code to modify your base display node however you like.
+
+The most two most common things you'd do for a simple modified node would be:
+
+```Set2DTexture(node, Name);``` to set a 2D Display Models texture to be the a .png with the same name as your `ModDisplay` class
+
+or
+
+```SetMeshTexture(node, Name)``` to set the main texture of the Node's `SkinnedMeshRenderer` to be a .png with the same name as your `ModDisplay` class.
+
+To get the .png files to edit for custom mesh textures, you can either use something like [AssetStudio](https://github.com/Perfare/AssetStudio/releases/latest) to get them from the game files yourself or use Timotheeee's [Custom Textures Mod](https://github.com/Timotheeee/btd6_mods/tree/master/custom_textures).
+
+## Applying ModDisplays
 
 
 
