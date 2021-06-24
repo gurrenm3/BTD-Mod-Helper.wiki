@@ -7,7 +7,7 @@ The first and most important part of making a custom Tower is to create a new cl
 
 ## Required Properties
 
-`TowerSet`: The family of Monkeys that your Tower should be put in. For now, just use one of the default constants provided of `PRIMRAY`, `MILITARY`, `MAGIC`, or `SUPPORT`.
+`TowerSet`: The family of Monkeys that your Tower should be put in. For now, just use one of the default constants provided of `PRIMARY`, `MILITARY`, `MAGIC`, or `SUPPORT`.
 
 `BaseTower`: The id of the default BTD Tower that your Tower is going to be copied from by default. So, if your Tower is most similar to a Dart Monkey, for instance, you should do `public override string BaseTower => TowerType.DartMonkey;`
 
