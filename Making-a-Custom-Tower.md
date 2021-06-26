@@ -98,6 +98,8 @@ If you want to provide different functionality for getting the png file name for
 
 ## ModTowerDisplays
 
+`ModTowerDisplays` are a special type of `ModDisplay` you can use that will automatically apply themselves to your Tower, so don't have to deal with manually applying different displays in your `ModUpgrade` code.
+
 Before you even start this, make sure you've read through [how to use normal ModDisplays](). Once you understand that, then this should be very straightforward.
 
 Instead of extending `ModDisplay` with your class, extend `ModTowerDisplay<TowerClass>` where `TowerClass` is your class that extends `ModTower`.
