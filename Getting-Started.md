@@ -8,6 +8,8 @@ You'll want to make a new project of the type "Class Library (.NET Framework)"
 
 ![Screenshot of Visual Studio Project Creation](https://media.discordapp.net/attachments/800115046134186026/859511093650128916/unknown.png)
 
+I'd recommend checking the "Place Solution and project in the same directory" box on the next page, but that's up to you.
+
 # Dependencies
 
 ![Screenshot of Visual Studio Reference Adding](https://media.discordapp.net/attachments/800115046134186026/859515434663411712/unknown.png)
