@@ -1,11 +1,13 @@
 BTD Mod Helper Wiki
 ## [Home](https://github.com/gurrenm3/BTD-Mod-Helper/wiki)
 
-## BTD Modding Info
+## Starting BTD Modding
 
 [Prerequisites](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Prerequisites)
 
 [Getting Started](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Getting-Started)
+
+## BTD Modding Info
 
 [BTD6 Internal Structure](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/BTD6-Internal-Structure)
 
