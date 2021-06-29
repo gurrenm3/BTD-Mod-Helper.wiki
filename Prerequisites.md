@@ -13,7 +13,7 @@ Other viable options exist like JetBrains [Rider](https://www.jetbrains.com/ride
 
 ## Visual Studio
 
-TODO: guide for installing and setting up visual studio
+Go through the Visual Studio installation process as normal, just being sure that you have selected the ".NET desktop development" Workload.
 
 ## Basic Understanding of C#
 
