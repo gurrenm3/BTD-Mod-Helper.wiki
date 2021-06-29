@@ -25,4 +25,6 @@ Users of the Mod Helper may have noticed that our [releases](https://github.com/
 
 To be able to see all this documentation from within your IDE, all you have to do is make sure you have the .xml file in the same folder as the .dll file that you added to your project as a dependency.
 
-Then, you should be able to see helpful comments like on Mod Helper methods like this. [screenshot]
+Then, you should be able to see helpful comments like on Mod Helper methods like this
+
+ ![Screenshot of doc comment popup](https://media.discordapp.net/attachments/800115046134186026/859521355521982484/unknown.png)
