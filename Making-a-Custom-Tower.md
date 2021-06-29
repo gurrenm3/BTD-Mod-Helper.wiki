@@ -61,7 +61,7 @@ Similarly to `ModTower`, there's just one required method to override, and it's 
 
 Also similarly to `TowerModel`, the basic information of the tower is already there, so if you want this upgrade to have different effects depending on what tier the tower is, you can access `towerModel.tiers` or even `towerModel.appliedUpgrades` (just remember to use `ModContent.UpgradeID<T>()` to use the exact name).
 
-By default, `ModUpgrade`s will be applied by doing all the top path ones first, then the middle path, then the bottom path, going in tier order 1 - 5 within the paths. If you want to change that, look at the optional `Priority` property.
+By default, `ModUpgrade`s will be applied in tier order 1 - 5, doing Top -> Middle -> Bottom at each tier. If you want to change that, look at the optional `Priority` property.
 
 ## Portrait and Icon
 
