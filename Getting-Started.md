@@ -1,4 +1,4 @@
-If you want to just use the Template Mod Project that we're trying out, then you can download that here and skip to the 
+If you want to just use the Template Mod Project that we're trying out, then you can download that here and skip to the [Compiling]() section
 
 # Creating a new Mod Project
 
