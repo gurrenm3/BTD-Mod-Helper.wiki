@@ -1,4 +1,4 @@
-If you want to just use the Template Mod Project that we're trying out, then you can download that here and skip to the [Compiling]() section
+If you want to just use the Template Mod Project that we're trying out, then you can download that [here](https://github.com/gurrenm3/BTD-Mod-Helper/blob/master/TemplateMod.zip) and skip to the [Compiling](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Getting-Started#compiling) section
 
 # Creating a new Mod Project
 
