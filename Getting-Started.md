@@ -1,4 +1,6 @@
-If you want to just use the Template Mod Project that we're trying out, then you can download that [here](https://github.com/gurrenm3/BTD-Mod-Helper/blob/master/TemplateMod.zip) and skip to the [Compiling](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Getting-Started#compiling) section
+If you want to just use the Template Mod Project that we're trying out, then you can download that [here](https://github.com/gurrenm3/BTD-Mod-Helper/blob/master/TemplateMod.zip) and skip to the [Compiling](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Getting-Started#compiling) section.
+
+Warning: The Template is dependent on your BloonsTD6 installation being "C:\Program Files (x86)\Steam\steamapps\common\BloonsTD6".
 
 # Creating a new Mod Project
 
