@@ -1,3 +1,5 @@
+[BTD6 Mods and Discussion Discord Server](https://discord.gg/AGnVESuu3R)
+
 [Guide for Installing Mods](https://hemisemidemipresent.github.io/btd6-modding-tutorial/)
 
 [Harmony Patch Documentation](https://harmony.pardeike.net/articles/patching.html)
