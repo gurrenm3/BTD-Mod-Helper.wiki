@@ -1,10 +1,10 @@
 This page will serve as an overview for creating a custom Tower. Having at least a partial understanding of the [ModContent](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/ModContent) system is recommended if you want a better understanding of what exactly these steps do.
 
-If you're not someone who's good with following written guides, you can look at some examples: (links coming soon)
+If you're not someone who's good with following written guides, you can look at some examples:
 
-Doombubbles' Card Monkey
+Doombubbles' [Card Monkey](https://github.com/doombubbles/card-monkey)
 
-Greenphx's
+Greenphx's [Mini Custom Towers V2](https://github.com/Greenphx9/BTD6Mods/tree/main/MiniCustomTowersV2)
 
 # ModTower
 
