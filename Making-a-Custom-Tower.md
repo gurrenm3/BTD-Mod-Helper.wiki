@@ -111,11 +111,11 @@ Before you even start this, make sure you've read through [how to use normal Mod
 
 Instead of extending `ModDisplay` with your class, extend `ModTowerDisplay<TowerClass>` where `TowerClass` is your class that extends `ModTower`.
 
-When you do this, instead of if requiring you to override `ModifyDisplayNode(UnityDisplayNode node)`, it'll require you to override `UseForTower(int[] tiers)`.
+When you do this, instead of it requiring you to override `ModifyDisplayNode(UnityDisplayNode node)`, it'll require you to override `UseForTower(int[] tiers)`.
 
 `UseForTower` simply takes in an `int[3]` of the Tower's tiers and just returns `true` or `false` for if your Tower should use this Model at those given tiers.
 
-`ModifyDisplayNode` is not required to be overridden, but that's just because it now has the default behavior of setting the Mesh Texture of the Node to be a .png file with the same name as the class. If you want to do something more than that, you'll still want to override this method.
+`ModifyDisplayNode` is not required to be overridden, but that's just because it now has the default behavior of setting the Mesh Texture of the Node to be a .png file with the same name as the class. If you want to do something more/other than that, you'll still want to override this method.
 
 
 ***
