@@ -1,6 +1,8 @@
-This page will serve as an overview for creating a custom Tower. Having at least a partial understanding of the [ModContent](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/ModContent) system is recommended if you want a better understanding of what exactly these steps do.
+**This guide assumes that you already have at least a basic knowledge of C#, and have set up a modding environment as explained on this wiki. Without both of those things being true, this likely won't be a very useful resource for you.**
 
-If you're not someone who's good with following written guides, you can look at some examples:
+If you want a better understanding of what exactly these steps actually do, then having at least a partial understanding of the [ModContent](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/ModContent) system would be helpful.
+
+If you're not someone who likes following step by step written guides, you can look at these for some complete examples:
 
 Doombubbles' [Card Monkey](https://github.com/doombubbles/card-monkey)
 
