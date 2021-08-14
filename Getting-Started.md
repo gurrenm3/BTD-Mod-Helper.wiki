@@ -33,19 +33,24 @@ The most common location for your BloonsTD6 folder is "C:\Program Files (x86)\St
 
 # Main Mod File
 
-In order to access all of the Mod Helper's features, your Main mod file should extend from `BloonsTD6Mod` instead of `MelonMod`.
+In order to access all of the Mod Helper's features, you need a Main mod file that extends from `BloonsTD6Mod` instead of `MelonMod`.
 
-This will be important for many Mod Helper features, like In Game Mod Settings, Auto Updating, and Hooks.
+```cs
+using BTD_Mod_Helper;
+using MelonLoader;
 
-You'll also need to add the MelonLoader AssemblyInfo here
+[assembly: MelonInfo(typeof(TemplateMod.Main), "Your Mod Name", "1.0.0", "Your Name")]
+[assembly: MelonGame("Ninja Kiwi", "BloonsTD6")]
+namespace TemplateMod
+{
+    public class Main : BloonsTD6Mod
+    {
+	    
+    }
+}
+```
 
-![Screenshot of Visual Studio Main.cs](https://media.discordapp.net/attachments/800115046134186026/859519784022310932/unknown.png)
-
-`[assembly: MelonInfo(typeof(TemplateMod.TemplateMain), "Your Mod Name", "1.0.0", "Your Name")]`
-
-`[assembly: MelonGame("Ninja Kiwi", "BloonsTD6")]`
-
-You could also add this to "...\YourModName\Properties\AssemblyInfo.cs" if you wanted.
+This will be important for many Mod Helper features, like Towers, In Game Mod Settings, Auto Updating, and Hooks.
 
 # Compiling
 
