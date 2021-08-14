@@ -42,6 +42,50 @@ The Icon and Portrait for your Tower are defaulted to being .png files named `To
 
 If you want to change this, then you can override the `Portrait` / `Icon` properties.
 
+## Example
+
+Here's a completed example of a `ModTower` class from the Card Monkey mod
+
+```cs
+/* imports */
+
+namespace CardMonkey
+{
+    /// <summary>
+    /// The main class that adds the core tower to the game
+    /// </summary>
+    public class CardMonkey : ModTower
+    {
+        // public override string Portrait => "Don't need to override this, using the default of CardMonkey-Portrait.png";
+        // public override string Icon => "Don't need to override this, using the default of CardMonkey-Icon.png";
+
+        public override string TowerSet => PRIMARY;
+        public override string BaseTower => TowerType.DartMonkey;
+        public override int Cost => 400;
+
+        public override int TopPathUpgrades => 5;
+        public override int MiddlePathUpgrades => 5;
+        public override int BottomPathUpgrades => 5;
+        public override string Description => "Throws playing cards at Bloons";
+
+        // public override string DisplayName => "Don't need to override this, the default turns it into 'Card Monkey'"
+
+        public override void ModifyBaseTowerModel(TowerModel towerModel)
+        {
+            towerModel.range += 10;
+            var attackModel = towerModel.GetAttackModel();
+            attackModel.range += 10;
+            
+            
+            var projectile = attackModel.weapons[0].projectile;
+            projectile.ApplyDisplay<RedCardDisplay>();  // Make the projectiles look like Cards
+            projectile.pierce += 2;
+        }
+
+    }
+}
+```
+
 ***
 
 # ModUpgrade(s)
@@ -77,6 +121,36 @@ The Icon associated with your Upgrade and the Portrait for your Tower when this 
 If you want to change this, then you can override the `Portrait` / `Icon` properties.
 
 The Mod Helper uses the same logic as the base game does for deciding that towers with two highest tier upgrades at the same tier should have portraits determined as Middle > Top > Bottom.
+
+## Example
+
+Here's a completed example of a `ModUpgrade` class from the Card Monkey mod
+
+```cs
+/* imports */
+
+namespace CardMonkey.Upgrades.TopPath
+{
+    public class Pair : ModUpgrade<CardMonkey>
+    {
+        // public override string Portrait => "Don't need to override this, using the default of Pair-Portrait.png";
+        // public override string Icon => "Don't need to override this, using the default of Pair-Icon.png";
+
+        public override int Path => TOP;
+        public override int Tier => 1;
+        public override int Cost => 500;
+        
+        // public override string DisplayName => "Don't need to override this, the default turns it into 'Pair'"
+        
+        public override string Description => "Throws two cards at a time";
+
+        public override void ApplyUpgrade(TowerModel tower)
+        {
+            tower.GetWeapon().emission = new ArcEmissionModel("ArcEmissionModel_", 2, 0, 10, null, false, false);
+        }
+    }
+}
+```
 
 ***
 
@@ -117,6 +191,38 @@ When you do this, instead of it requiring you to override `ModifyDisplayNode(Uni
 
 `ModifyDisplayNode` is not required to be overridden, but that's just because it now has the default behavior of setting the Mesh Texture of the Node to be a .png file with the same name as the class. If you want to do something more/other than that, you'll still want to override this method.
 
+## Example
+
+Here's a completed example of a `ModTowerDisplay` class from the CardMonkey mod
+
+```cs
+/* imports */
+
+namespace CardMonkey.Displays.Tier5
+{
+    public class TFDisplay : ModTowerDisplay<CardMonkey>
+    {
+        public override string BaseDisplay => GetDisplay(TowerType.BoomerangMonkey, 0, 0, 4);
+
+        public override bool UseForTower(int[] tiers)
+        {
+            return tiers[2] == 5;
+        }
+
+        public override float Scale => 1.2f;
+
+        public override void ModifyDisplayNode(UnityDisplayNode node)
+        {
+            //node.SaveMeshTexture(); used this to get the texture to edit
+            //node.PrintInfo(); used this to get the bone names and other info
+            
+            node.RemoveBone("SuperMonkeyRig:Dart");  // remove the boomerang from his hand
+
+            SetMeshTexture(node, Name);  // Name in this case is just 'TFDisplay' so it will find 'TFDiplay.png'
+        }
+    }
+}
+```
 
 ***
 
