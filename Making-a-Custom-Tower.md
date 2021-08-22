@@ -226,4 +226,4 @@ namespace CardMonkey.Displays.Tier5
 
 ***
 
-# Congratulations! You know have all the required information to make a fully featured Custom Tower.
+# Congratulations! You know have all the required information on the Mod Helper's role in making a fully featured Custom Tower. It's actual functionality will come down to how you edit the Models within the `ModifyBaseTower` and `ApplyUpgrade` methods, which means interacting with Ninja Kiwi's own systems. The Mod Helper's extension can make that easier
