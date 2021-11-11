@@ -27,7 +27,7 @@ BTD Mod Helper Wiki
 
 [**Making a Custom Tower**](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Making-a-Custom-Tower)
 
-[**Making a Custom Paragon**](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Making-a-Custom-Paragon)
+[**(NEW) Making a Custom Paragon**](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Making-a-Custom-Paragon)
 
 [In Game Mod Settings](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/In-Game-Mod-Settings)
 
