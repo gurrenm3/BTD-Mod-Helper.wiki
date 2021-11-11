@@ -42,6 +42,8 @@ The Icon and Portrait for your Tower are defaulted to being .png files named `To
 
 If you want to change this, then you can override the `Portrait` / `Icon` properties.
 
+OR, if you'd rather use existing `SpriteReference`s already in the game instead of adding new .pngs, you can override the `PortraitReference` and `IconReference` properties, and it won't try to use pngs.
+
 ## Example
 
 Here's a completed example of a `ModTower` class from the Card Monkey mod
