@@ -25,7 +25,9 @@ BTD Mod Helper Wiki
 
 [Custom Textures and Displays](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Custom-Textures-and-Displays)
 
-[Making a Custom Tower](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Making-a-Custom-Tower)
+[**Making a Custom Tower**](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Making-a-Custom-Tower)
+
+[**Making a Custom Paragon**](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Making-a-Custom-Paragon)
 
 [In Game Mod Settings](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/In-Game-Mod-Settings)
 
