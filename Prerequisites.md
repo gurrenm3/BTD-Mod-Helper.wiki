@@ -13,7 +13,9 @@ Other viable options exist like JetBrains [Rider](https://www.jetbrains.com/ride
 
 ## Visual Studio
 
-Go through the Visual Studio installation process as normal, just being sure that you have selected the ".NET desktop development" Workload.
+Go through the Visual Studio installation process as normal, just being sure that you have selected the ".NET desktop development tools" Workload.
+
+NEW WITH VS 2022: Make sure ".NET Framework 4.8 development tools" and/or ".NET Framework 4.7.2 development tools" are included in your workloads as well.
 
 ## Basic Understanding of C#
 
