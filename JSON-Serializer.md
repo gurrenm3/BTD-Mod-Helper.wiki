@@ -33,6 +33,11 @@ Il2CppSaveToFile<T>(T jsonObject, string savePath, bool shouldIndent = true, boo
 
 you can also use Ninja Kiwi's own logger, using the `Assets.Scripts.Utils.FileIOUtil`.
 
+```cs
+FileIOUtil.LogToFile("filepath.json", obj);
+```
+(this will log it to `C:\Users\<username>\AppData\LocalLow\Ninja Kiwi\BloonsTD6`)
+
 ## Deserializing
 
 doing the opposite of serializing, converting an JSON string to an Object
