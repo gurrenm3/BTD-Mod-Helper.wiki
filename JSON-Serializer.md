@@ -1,27 +1,41 @@
+
 BTD Mod Helper contains ways to easily convert an object to a JSON string, and vice versa
 
 # `BTD_Mod_Helper.Api.JsonSerializer`
 
 ## Serializing
 
-converting an Object to a JSON string
+### converting an Object to a JSON string
 
-`SerializeJson<T>((T objectToSerialize, bool shouldIndent = true, bool ignoreNulls = false)` - for `System.Object`
+for `System.Object`
+```cs
+SerializeJson<T>((T objectToSerialize, bool shouldIndent = true, bool ignoreNulls = false)
+```
 
-`SerializeJson<T>(T objectToSerialize, JsonSerializerSettings serializerSettings, bool shouldIndent = true)` - same as above but allows you to put in a [`JsonSerializerSettings`](https://www.newtonsoft.com/json/help/html/T_Newtonsoft_Json_JsonSerializerSettings.htm)
+same as above but allows you to put in a [`JsonSerializerSettings`](https://www.newtonsoft.com/json/help/html/T_Newtonsoft_Json_JsonSerializerSettings.htm)
+```cs
+SerializeJson<T>(T objectToSerialize, JsonSerializerSettings serializerSettings, bool shouldIndent = true)
+```
 
-`SaveToFile<T>(T jsonObject, string savePath, JsonSerializerSettings serializerSettings, bool shouldIndent = true, bool overwriteExisting = true)` - 
 same as above, but this time instead of returning a string it logs it to a specified `savePath`
+```cs
+SaveToFile<T>(T jsonObject, string savePath, JsonSerializerSettings serializerSettings, bool shouldIndent = true, bool overwriteExisting = true)
+```
 
-`Il2CppSerializeJson<T>(T il2cppObject, bool shouldIndent = true)` - for `Il2CppSystem.Object`
-
-`Il2CppSaveToFile<T>(T jsonObject, string savePath, bool shouldIndent = true, bool overwriteExisting = true)` - does the above but instead of returning a string it logs it to a specified `savePath`
+for `Il2CppSystem.Object`
+```cs
+Il2CppSerializeJson<T>(T il2cppObject, bool shouldIndent = true)
+```
+does the above but instead of returning a string it logs it to a specified `savePath`
+```cs
+Il2CppSaveToFile<T>(T jsonObject, string savePath, bool shouldIndent = true, bool overwriteExisting = true)
+```
 
 ## Deserializing
 
 doing the opposite of serializing, converting an JSON string to an Object
 
-**note: NOT GUARANTEED to work for `Il2CppSystem.Object`s that do not have a constructor or `[Serializable]` attribute**
+### **note: NOT GUARANTEED to work for `Il2CppSystem.Object`s that do not have a constructor or `[Serializable]` attribute**
 
 `DeserializeJson<T>(string text)` - uses `Newtonsoft.Json` to deserialize non-Il2Cpp objects
 
