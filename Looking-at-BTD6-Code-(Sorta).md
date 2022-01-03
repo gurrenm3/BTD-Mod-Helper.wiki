@@ -16,7 +16,9 @@ Unfortunately, due to the game's usage of [IL2CPP](https://github.com/gurrenm3/B
 ### What We CAN See
 * File, Method, Field, Property Names
 * Method, Field, Property types used
-* Number of times a Method is used
+* Number of times a Method/Class is used (using Analyze)
+
+![Screenshot of Analyze](https://media.discordapp.net/attachments/699781597515481159/927370622038863903/unknown.png)
 
 ### What we CAN'T See
 * The actual code within method bodies
