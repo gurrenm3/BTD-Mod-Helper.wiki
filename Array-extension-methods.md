@@ -5,13 +5,14 @@ When modding and dealing with Ninja Kiwi's code, it is often frustrating having 
 
 Here are all the types of lists/arrays supported
 
-| type of array/list               | method                         |
-| -------------------------------- | ------------------------------ |
-| `System.List<T>`                 | `.ToList<T>()`                 |
-| `Il2CppSystem.List<T>`           | `.ToIl2CppList<T>()`           |
-| `Assets.Scripts.Utils.LockList`  | `.ToLockList<T>()`             |
-| `Assets.Scripts.Utils.SizedList` | `.ToSizedList<T>()`            |
-| `Il2CppReferenceArrays`          | `.ToIl2CppReferenceArray<T>()` |
+| type of array/list                  | method                         |
+| ----------------------------------- | ------------------------------ |
+| `System.List<T>`                    | `.ToList<T>()`                 |
+| `Il2CppSystem.List<T>`              | `.ToIl2CppList<T>()`           |
+| `Assets.Scripts.Utils.LockList<T>`  | `.ToLockList<T>()`             |
+| `Assets.Scripts.Utils.SizedList<T>` | `.ToSizedList<T>()`            |
+| `Il2CppReferenceArray<T>`           | `.ToIl2CppReferenceArray<T>()` |
+
 
 
 they can all be seamlessly converted to one another
