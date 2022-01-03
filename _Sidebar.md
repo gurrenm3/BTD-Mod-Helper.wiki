@@ -33,6 +33,8 @@ BTD Mod Helper Wiki
 
 [Auto Updating](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Auto-Updating)
 
+### Extension Methods
+
 [Common Extension Methods](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Common-Extension-Methods)
 
 [JSON Serialization](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/JSON-Serializer)
