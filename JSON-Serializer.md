@@ -31,6 +31,8 @@ does the above but instead of returning a string it logs it to a specified `save
 Il2CppSaveToFile<T>(T jsonObject, string savePath, bool shouldIndent = true, bool overwriteExisting = true)
 ```
 
+you can also use Ninja Kiwi's own logger, using the `Assets.Scripts.Utils.FileIOUtil`.
+
 ## Deserializing
 
 doing the opposite of serializing, converting an JSON string to an Object
