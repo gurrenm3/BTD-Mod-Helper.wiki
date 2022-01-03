@@ -36,3 +36,5 @@ BTD Mod Helper Wiki
 [Common Extension Methods](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Common-Extension-Methods)
 
 [JSON Serialization](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/JSON-Serializer)
+
+[Array Extension Methods](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Array-extension-methods)
