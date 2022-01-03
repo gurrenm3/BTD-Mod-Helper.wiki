@@ -4,7 +4,10 @@
 
 [dnSpy](https://github.com/dnSpy/dnSpy/releases) is a program that lets you look into compiled Assemblies to see their code, to a certain extent. For Bloons TD 6, this means we'll be opening `...\BloonsTD6\MelonLoader\Managed\Assembly-CSharp.dll` file to look at the Main Bloons TD 6 code. It'll look something like this: ![Screenshot of dnSpy](https://media.discordapp.net/attachments/800115046134186026/859498956270862356/unknown.png)
 
-You can navigate around the Assembly just using dnSpy, or you can go to File -> Export to Project to save it as a .csproj that you can open up in your favorite IDE to navigate around in a more familiar way. ![Screenshot of dnSpy Exporting to project](https://media.discordapp.net/attachments/800115046134186026/859500013431160872/unknown.png?width=1250&height=702)
+You can navigate around the Assembly just using dnSpy, especially using the search function:
+![screenshot of dnSpy search](https://media.discordapp.net/attachments/699781597515481159/927370134887215134/unknown.png)
+
+or you can go to File -> Export to Project to save it as a .csproj that you can open up in your favorite IDE to navigate around in a more familiar way. ![Screenshot of dnSpy Exporting to project](https://media.discordapp.net/attachments/800115046134186026/859500013431160872/unknown.png?width=1250&height=702)
 
 ## Limitations
 
