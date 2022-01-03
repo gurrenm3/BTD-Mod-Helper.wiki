@@ -11,3 +11,7 @@ The Mod Helper contains hundreds of [Extension Methods](https://docs.microsoft.c
 ## Dealing with Custom Displays
 
 `ApplyDisplay<T>()` is present on `TowerModel`s, `ProjectileModel`s and `DisplayModel`s and can be used to directly apply your Custom Display with type `T` to the given model.
+
+## Arrays
+
+see [Array Extension Methods](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Array-extension-methods)
