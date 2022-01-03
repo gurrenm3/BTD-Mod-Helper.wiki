@@ -1,6 +1,7 @@
 # Array Extension methods
 
 ## Conversion
+
 When modding and dealing with Ninja Kiwi's code, it is often frustrating having to convert/read/edit all sorts of different Array/List-like _things_
 
 Here are all the types of lists/arrays supported
@@ -13,11 +14,10 @@ Here are all the types of lists/arrays supported
 | `Assets.Scripts.Utils.SizedList<T>` | `.ToSizedList<T>()`            |
 | `Il2CppReferenceArray<T>`           | `.ToIl2CppReferenceArray<T>()` |
 
-
-
 they can all be seamlessly converted to one another
 
 e.g.
+
 ```cs
 System.List<AbilityModel> list = new System.List<AbilityModel>();
 Il2CppReferenceArray<AbilityModel> a = list.ToIl2CppReferenceArray<AbilityModel>();
@@ -41,4 +41,26 @@ let `arr` denote the relevant Array/List, e.g. `LockList<BloonModel>` or `Il2Cpp
 | `RemoveItemOfType<TSource, TCast>(arr)`  | returns an `arr` where one item which can be type-casted to `TCast` is removed                    |
 | `RemoveItemsOfType<TSource, TCast>(arr)` | returns an `arr` where every item which can be type-casted to `TCast` is removed                  |
 
+# IEnumerable
 
+The extension methods for this only allows for the following functions:
+
+-   `Duplicate(arr)<T>`
+-   `DuplicateAs<TSource, TCast>(arr)`
+-   `.ToIl2CppList<T>()`
+-   `.ToLockList<T>()`
+-   `.ToIl2CppReferenceArray<T>()`
+
+There is also an [`ArgMax<T, K>` function](https://stackoverflow.com/a/35462350)
+
+```cs
+public static T ArgMax<T, K>(this IEnumerable<T> source, Func<T, K> map, IComparer<K> comparer = null){
+    //...
+}
+```
+
+So you can put it simply
+
+```cs
+var itemWithMaxPropValue = collection.ArgMax(x => x.Property);
+```
