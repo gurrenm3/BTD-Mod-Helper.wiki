@@ -101,3 +101,20 @@ public class CustomLevel2 : ModHeroLevel<MyCutomHero>
 ## Visuals
 
 Like with `ModUpgrade`s, if you include an image named after your ModUpgrade with "-Portrait" following it, then your hero will use that as its portrait if it's at least that level.
+
+## Example
+
+A full example from the Industrial Farmer mod
+
+```cs
+public class Level7 : ModHeroLevel<IndustrialFarmer>
+{
+    public override string Description => "Range is increased.";
+    public override int Level => 7;
+    public override void ApplyUpgrade(TowerModel towerModel)
+    {
+        towerModel.range += 15;
+        towerModel.GetBehavior<CollectCashZoneModel>().attractRange += 15;
+    }
+}
+```
