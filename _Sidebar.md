@@ -19,15 +19,19 @@ BTD Mod Helper Wiki
 
 ## Mod Helper Features
 
+[**Making a Custom Tower**](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Making-a-Custom-Tower)
+
+[**Making a Custom Paragon**](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Making-a-Custom-Paragon)
+
+[**Making a Custom Hero**](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Making-a-Custom-Hero)
+
+## Mod Helper Utilities
+
 [Using Mod Helper Hooks](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Using-Mod-Helper-Hooks)
 
 [ModContent](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/ModContent)
 
 [Custom Textures and Displays](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Custom-Textures-and-Displays)
-
-[**Making a Custom Tower**](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Making-a-Custom-Tower)
-
-[**[NEW] Making a Custom Paragon**](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Making-a-Custom-Paragon)
 
 [In Game Mod Settings](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/In-Game-Mod-Settings)
 
