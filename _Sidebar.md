@@ -7,6 +7,15 @@ BTD Mod Helper Wiki
 
 [Getting Started](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Getting-Started)
 
+
+## Mod Helper Features
+
+[**Making a Custom Tower**](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Making-a-Custom-Tower)
+
+[**Making a Custom Paragon**](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Making-a-Custom-Paragon)
+
+[**Making a Custom Hero**](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Making-a-Custom-Hero)
+
 ## BTD Modding Info
 
 [BTD6 Internal Structure](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/BTD6-Internal-Structure)
@@ -17,13 +26,6 @@ BTD Mod Helper Wiki
 
 [Useful Resources](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Useful-Resources)
 
-## Mod Helper Features
-
-[**Making a Custom Tower**](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Making-a-Custom-Tower)
-
-[**Making a Custom Paragon**](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Making-a-Custom-Paragon)
-
-[**Making a Custom Hero**](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Making-a-Custom-Hero)
 
 ## Mod Helper Utilities
 
