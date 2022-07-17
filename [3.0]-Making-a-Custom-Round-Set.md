@@ -1,0 +1,1 @@
+# NOTE: This is a feature added in 3.0, which hasn't been widely released yet. To make use of it, you'll need to use the latest alpha version of the mod helper from the [GitHub Actions](https://github.com/gurrenm3/BTD-Mod-Helper/actions)
