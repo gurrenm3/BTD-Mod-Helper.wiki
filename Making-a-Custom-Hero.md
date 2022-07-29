@@ -92,11 +92,19 @@ public class CustomLevel2 : ModHeroLevel<MyCutomHero>
 
 `AbilityName`: If this upgrade adds an ability, then you must indicate the `DisplayName` field of its `AbilityModel` hero
 
-`AbilityDescription`: 
+`AbilityDescription`: What you want the displayed description of the ability to be
 
 ## Required Methods
 
 `ApplyUpgrade(TowerModel towerModel)`: Just like `ModUpgrade`, apply the effects to the tower model that you want leveling up to provide.
+
+If you're adding a new Ability with this upgrade, as well as making use of the `AbilityName` and `AbilityDescription` properties, you should also be sure to include a line like this when constructing your `AbilityModel`.
+
+```cs
+abilityModel.addedViaUpgrade = Id;
+```
+
+This will help make sure the Ability is shown properly for this upgrade/level in the Hero screen.
 
 ## Visuals
 
