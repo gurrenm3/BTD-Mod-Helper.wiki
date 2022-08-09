@@ -2,8 +2,8 @@
 
 ## How to use the Mod Helper 3.0
 
-1. Download and install a [MelonLoader alpha build from their Github Actions](https://github.com/LavaGang/MelonLoader/actions/runs/2645923991).
-    - You'll just need to scroll down to the artifacts section and download the appropriate one, most likely [MelonLoader.x64.CI.Release](https://github.com/LavaGang/MelonLoader/suites/7294909035/artifacts/294313767). 
+1. Download and install a [MelonLoader alpha build from their Github Actions](https://github.com/LavaGang/MelonLoader/actions/runs/2806436995).
+    - You'll just need to scroll down to the artifacts section and download the appropriate one, most likely [MelonLoader.x64.CI.Release](https://github.com/LavaGang/MelonLoader/suites/7690694577/artifacts/321208644). 
     - Then simply unzip it and drop the MelonLoader folder and version.dll into your BloonsTD6 folder, replacing files if it asks.
 2. Download the latest Mod Helper 3.0 Alpha version. You can get the absolutely latest version from [our own GitHub Actions](https://github.com/gurrenm3/BTD-Mod-Helper/actions), or see the doombubbles forked repo using 3.0 as the main branch for [named Alpha releases](https://github.com/doombubbles/BTD-Mod-Helper/releases) that will also appear in the Mods Menu.
     - The .dll file has been renamed (no more spaces, so can be sent more easily!) so make sure to delete the old Mod Helper .dll
