@@ -1,4 +1,4 @@
-### The new Mod Helper 3.0 update is nearly ready for release, but it relies on a couple of features from the MelonLoader 0.5.5 update that is coming soon but hasn't widely released just yet. Until then, Mod Helper 3.0 will be in an Alpha state where people can begin updating their mods for the new features and test for bugs.
+### The new Mod Helper 3.0 update has been in the works for a while, and it is the version that has Tower / Display fixes for BTD6 v32. It's nearly ready for release, but it relies on a couple of features from the MelonLoader 0.5.5 update that is also coming soon but hasn't widely released just yet.
 
 ## How to use the Mod Helper 3.0
 
