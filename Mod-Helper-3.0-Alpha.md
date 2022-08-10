@@ -13,3 +13,5 @@
 ### For modders who want to update their mods, see [3.0 Migration Guide](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/%5B3.0%5D-Migration-Guide)
 
 ### For even more specific information about getting Mods to be visible in the Mod Browser, see [3.0 Appearing in the Mod Browser](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/%5B3.0%5D-Appearing-in-the-Mod-Browser-%28ModHelperData%29)
+
+## As this is still an alpha, things may still not be fully stable, and helpers within the BTD6 modding and MelonLoader communities may not be equipped to help with every problem you encounter.
