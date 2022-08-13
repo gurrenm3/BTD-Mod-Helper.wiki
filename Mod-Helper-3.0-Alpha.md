@@ -1,3 +1,9 @@
+# Mod Helper 3.0 is now out of Alpha and has officially released! 
+# [See the release page here](https://github.com/gurrenm3/BTD-Mod-Helper/releases/tag/3.0.0)
+
+<details>
+<summary><h2>Original Page</h2></summary>
+
 ### The new Mod Helper 3.0 update has been in the works for a while, and it is the version that has Tower / Display fixes for BTD6 v32. It's nearly ready for release, but it relies on a couple of features from the MelonLoader 0.5.5 update that is also coming soon but hasn't widely released just yet.
 
 ## How to use the Mod Helper 3.0
@@ -15,3 +21,5 @@
 ### For even more specific information about getting Mods to be visible in the Mod Browser, see [3.0 Appearing in the Mod Browser](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/%5B3.0%5D-Appearing-in-the-Mod-Browser-%28ModHelperData%29)
 
 ## As this is still an alpha, things may still not be fully stable, and helpers within the BTD6 modding and MelonLoader communities may not be equipped to help with every problem you encounter.
+
+</details>
