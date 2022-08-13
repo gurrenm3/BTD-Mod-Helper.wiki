@@ -13,9 +13,13 @@ BTD Mod Helper requires <u>MelonLoader v0.5.5</u> or above. At the time of writi
 
 You may need to tell your browser that it's ok that the file is not commonly downloaded and to continue anyway.
 
-To install, all you need to do is to open the zip file and drag all the contents (the `MelonLoader` folder, `version.dll` file and `NOTICE.txt` file) into your BloonsTD6 folder. By default your BloonsTD6 folder will be located somewhere like `C:\Program Files (x86)\Steam\steamapps\common\BloonsTD6`. If that's not correct, you can right click the game in your Steam library and select Manage > Browse Local Files. (Also, if it prompts you, select "Replace the files in the destination).
+To install, all you need to do is to open the zip file and drag all the contents (the `MelonLoader` folder, `version.dll` file and `NOTICE.txt` file) into your BloonsTD6 folder. By default your BloonsTD6 folder will be located somewhere like `C:\Program Files (x86)\Steam\steamapps\common\BloonsTD6`. If that's not correct, you can right click the game in your Steam library and select Manage > Browse Local Files. (Also, if it prompts you, select "Replace the files in the destination). Your BloonsTD6 Folder should then look something like this:
 
-Then, the next time you open the game, MelonLoader will spend some time generating the files it needs and also a new Mods folder within your BloonsTD6 folder.
+![BloonsTD6 Folder Screenshot before running MelonLoader](https://media.discordapp.net/attachments/800115046134186026/1007815593250017403/unknown.png)
+
+Then, the next time you open the game, MelonLoader will spend some time generating the files it needs and also a new Mods folder within your BloonsTD6 folder. It oughta look similar to
+
+![BloonsTD6 Folder Screenshot after running MelonLoader](https://media.discordapp.net/attachments/800115046134186026/1007815991578869840/unknown.png)
 
 ## 3. Install BTD Mod Helper
 
