@@ -8,7 +8,7 @@ We can't help you if you don't own a legitimately acquired copy of BTD6 on Steam
 
 BTD Mod Helper requires <u>MelonLoader v0.5.5</u> or above. At the time of writing this, the latest version on the installer is still v0.5.4, so:
 
-### [Download 0.5.5 from here directly](https://github.com/LavaGang/MelonLoader/suites/7690694577/artifacts/321208644) NOTE: A GitHub account is required, but this is nice to have anyway so you can give Stars to your favorite mods!
+### [Download 0.5.5 from here directly](https://github.com/LavaGang/MelonLoader/suites/7690694577/artifacts/321208644) NOTE: A GitHub account may be required, but this is nice to have anyway so you can give Stars to your favorite mods!
 [(Alternate Link, scroll down and download the "MelonLoader.x64.CI.Release" Artifact)](https://github.com/LavaGang/MelonLoader/actions/runs/2806436995#artifacts)
 
 You may need to tell your browser that it's ok that the file is not commonly downloaded and to continue anyway.
