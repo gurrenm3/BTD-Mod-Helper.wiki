@@ -6,14 +6,9 @@ We can't help you if you don't own a legitimately acquired copy of BTD6 on Steam
 
 ## 2. Install MelonLoader
 
-BTD Mod Helper requires <u>MelonLoader v0.5.5</u> or above. At the time of writing this, the latest version on the installer is still v0.5.4, so:
+BTD Mod Helper requires <u>MelonLoader v0.5.5</u> or above. You should follow the [instructions here](https://melonwiki.xyz/#/?id=automated-installation) for downloading and using the MelonLoader installer. By default your BloonsTD6 folder will be located somewhere like `C:\Program Files (x86)\Steam\steamapps\common\BloonsTD6`. If that's not correct, you can right click the game in your Steam library and select "Manage" > "Browse Local Files" to see where they are.
 
-### [Download 0.5.5 from here directly](https://github.com/LavaGang/MelonLoader/suites/7690694577/artifacts/321208644) NOTE: A GitHub account may be required, but this is nice to have anyway so you can give Stars to your favorite mods!
-[(Alternate Link, scroll down and download the "MelonLoader.x64.CI.Release" Artifact)](https://github.com/LavaGang/MelonLoader/actions/runs/2806436995#artifacts)
-
-You may need to tell your browser that it's ok that the file is not commonly downloaded and to continue anyway.
-
-To install, all you need to do is to open the zip file and drag all the contents (the `MelonLoader` folder, `version.dll` file and `NOTICE.txt` file) into your BloonsTD6 folder. By default your BloonsTD6 folder will be located somewhere like `C:\Program Files (x86)\Steam\steamapps\common\BloonsTD6`. If that's not correct, you can right click the game in your Steam library and select Manage > Browse Local Files. (Also, if it prompts you, select "Replace the files in the destination). Your BloonsTD6 Folder should then look something like this:
+After the installation, tour BloonsTD6 Folder should then look something like this:
 
 ![BloonsTD6 Folder Screenshot before running MelonLoader](https://media.discordapp.net/attachments/800115046134186026/1007815593250017403/unknown.png)
 
