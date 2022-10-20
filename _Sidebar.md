@@ -18,7 +18,7 @@ BTD Mod Helper Wiki
 
 ## 3.0 Features
 
-[Appearing in the Mod Browser](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/%5B3.0%5D-Appearing-in-the-Mod-Browser-(ModHelperData))
+[**Appearing in the Mod Browser**](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/%5B3.0%5D-Appearing-in-the-Mod-Browser-(ModHelperData))
 
 [Making a Custom Bloon](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/%5B3.0%5D-Making-a-Custom-Bloon)
 
