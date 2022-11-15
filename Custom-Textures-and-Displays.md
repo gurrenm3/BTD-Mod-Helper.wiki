@@ -2,7 +2,7 @@ This guide will cover both the inclusion of custom .png files to your mod and cu
 
 # Custom Textures
 
-## Including the PNGs
+## Including the PNGs (NOTE: This section only applies anymore if you aren't following the mod template / didn't use the Create Mod button)
 
 To make sure that your non-code files actually end up being included inside your .dll mod file, you need to change the way your C# project treats them.
 
@@ -32,7 +32,7 @@ When you create your own class that extends `ModDisplay`, it will prompt you to 
 
 ## Required Properties
 
-`BaseDisplay`: Similar to the `BaseTower` property of `ModTower`, this is the Display that will be copied for your display. This is a GUID, so you can either just copy that in directly if you know it, or do something like `public override string BaseDisplay => Game.instance.model.GetTower(TowerType.DartMonkey).display;` There's also constants like `Generic2dDisplay` that you could use.
+`BaseDisplay`: Similar to the `BaseTower` property of `ModTower`, this is the Display that will be copied for your display. This is a GUID, so you can either just copy that in directly if you know it, or do something like `public override string BaseDisplay => Game.instance.model.GetTower(TowerType.DartMonkey).display.GUID;` There's also constants like `Generic2dDisplay` that you could use.
 
 `ModifyDisplayNode(UnityDisplayNode node)`: Code to modify your base display node however you like.
 
