@@ -23,7 +23,7 @@ This wiki is not a C# tutorial. There are many places online you can go to in or
 
 ## Mod Helper Documentation
 
-Users of the Mod Helper may have noticed that our [releases](https://github.com/gurrenm3/BTD-Mod-Helper/releases) come in zip files with both a .dll file and .xml file. The .dll is obviously the mod itself, but the .xml file represents all the internal documentation that we've added to the Mod Helper.
+Users of the Mod Helper may have noticed that our [releases](https://github.com/gurrenm3/BTD-Mod-Helper/releases) come with both a .dll file and .xml file. The .dll is obviously the mod itself, but the .xml file represents all the internal documentation that we've added to the Mod Helper.
 
 To be able to see all this documentation from within your IDE, all you have to do is make sure you have the .xml file in the same folder as the .dll file that you added to your project as a dependency.
 
