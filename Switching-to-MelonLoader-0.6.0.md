@@ -3,7 +3,7 @@
 This page covers some tips for users / modders for dealing with the update to 0.6.0
 
 ## Tips for Users:
-* To see 0.6.0 in the MelonLoader installer, you need to check the "Show ALPHA Pre-Releases" box in the settings
+* To see 0.6.0 in the MelonLoader installer, you need to check the "Show ALPHA Pre-Releases" box in the settings. You can also directly download it from the [GitHub release](https://github.com/LavaGang/MelonLoader) to manually install it.
 
 ![Show ALPHA Pre-Releases Screenshot](https://cdn.discordapp.com/attachments/800115046134186026/1057073879744524318/image.png)
 
