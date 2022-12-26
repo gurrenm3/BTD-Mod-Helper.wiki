@@ -6,7 +6,7 @@ We can't help you if you don't own a legitimately acquired copy of BTD6 on Steam
 
 ## 2. Install MelonLoader
 
-BTD Mod Helper requires <u>MelonLoader v0.5.5</u> or above. You should follow the [instructions here](https://melonwiki.xyz/#/?id=automated-installation) for downloading and using the MelonLoader installer. By default your BloonsTD6 folder will be located somewhere like `C:\Program Files (x86)\Steam\steamapps\common\BloonsTD6`. If that's not correct, you can right click the game in your Steam library and select "Manage" > "Browse Local Files" to see where they are.
+BTD Mod Helper requires <u>MelonLoader v0.6.0</u> or above. **[DEC 2022 NOTE: SEE THIS PAGE FOR INFO ABOUT USING MELONLOADER 0.6.0](https://github.com/gurrenm3/BTD-Mod-Helper/wiki/Switching-to-MelonLoader-0.6.0)** You should follow the [instructions here](https://melonwiki.xyz/#/?id=automated-installation) for downloading and using the MelonLoader installer. By default your BloonsTD6 folder will be located somewhere like `C:\Program Files (x86)\Steam\steamapps\common\BloonsTD6`. If that's not correct, you can right click the game in your Steam library and select "Manage" > "Browse Local Files" to see where they are.
 
 After the installation, tour BloonsTD6 Folder should then look something like this:
 
