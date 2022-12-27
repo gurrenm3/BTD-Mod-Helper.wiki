@@ -33,5 +33,9 @@ using Il2CppInterop.Runtime;
 using Il2CppInterop.Runtime.InteropTypes;
 using Il2CppInterop.Runtime.InteropTypes.Arrays;
 ```
+
 *  0.6.0 also renames many other packages to have `Il2Cpp` in their name, most notable `Assets` => `Il2CppAssets`. You can address this pretty easily by doing a project-wide Find + Replace for `using Assets` to `using Il2CppAssets`.
+
+* Some Il2Cpp classes will simply require a `using Il2Cpp;`
+
 * As of Mod Helper 3.1.1, only mods that include the "WorksOnVersion" property with a value of "34" / "34.3" or higher will show up in the Mod Browser to make it clearer what mods will actually work. Once you've fixed your mods, update your ModHelperData [in a similar way to Ultimate Crosspathing](https://github.com/doombubbles/ultimate-crosspathing/blob/main/ModHelperData.cs#L7)
