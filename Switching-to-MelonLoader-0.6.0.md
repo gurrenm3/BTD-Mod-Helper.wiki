@@ -1,4 +1,4 @@
-# MelonLoader 0.6.0 alpha is the first official release to support BTD6 v34, but NO OLD MODS will work on it; EVERYTHING will need to be updated.
+# MelonLoader 0.6.0 alpha is the first official release that works for BTD6 v34, but NO OLD MODS will work on it; EVERYTHING will need to be updated.
 
 This page covers some tips for users / modders for dealing with the update to 0.6.0
 
